@@ -1,0 +1,24 @@
+{
+  "name": "opifex-shamir-split",
+  "version": "1.0.0",
+  "description": "OPİFEX SHAMIR SPLIT - Gizli anahtarları GF(256) Shamir Secret Sharing ile N parçaya bölen ve K parça ile birleştiren kripto CLI",
+  "main": "opifex_shamir.js",
+  "bin": {
+    "opifex-shamir-split": "./opifex_shamir.js"
+  },
+  "scripts": {
+    "start": "node opifex_shamir.js"
+  },
+  "keywords": [
+    "cryptography",
+    "shamir",
+    "secret-sharing",
+    "security",
+    "cli",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
